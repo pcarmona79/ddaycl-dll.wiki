@@ -1,1 +1,1 @@
-Welcome to the ddaycl-dll wiki!
+Bienvenidos al WiKi de ddaycl-dll
