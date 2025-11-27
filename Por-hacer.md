@@ -10,6 +10,8 @@
 
 - No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en ent->s.angles pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
 
-~~- En SP_worldspawn() de g_spawn.c se están fijando las cvars knifefest y swords a 0. Remover ya que por defecto están a 0 y esto las desactiva cada vez que se carga un mapa.~~
+- ~~En SP_worldspawn() de g_spawn.c se están fijando las cvars knifefest y swords a 0. Remover ya que por defecto están a 0 y esto las desactiva cada vez que se carga un mapa.~~
 
-~~- Hacer que el mensaje de las rachas aparezca en los logs del servidor.~~
+- ~~Hacer que el mensaje de las rachas aparezca en los logs del servidor.~~
+
+- ~~Drop_Shot() no bota la granada viva pero sí una granada nueva.~~
