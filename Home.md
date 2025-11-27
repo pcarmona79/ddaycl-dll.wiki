@@ -1,3 +1,3 @@
 Bienvenidos al WiKi de ddaycl-dll
 
-- [Cambios por hacer](wiki/Por-hacer)
+- [Cambios por hacer](Por-hacer)
